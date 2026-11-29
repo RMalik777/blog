@@ -244,8 +244,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       groq:
-        specifier: ^6.24.0
-        version: 6.24.0
+        specifier: ^6.25.0
+        version: 6.25.0
       lucide-react:
         specifier: ^1.77.0
         version: 1.77.0(@types/react@19.3.0)(react@19.3.1)
@@ -4997,8 +4997,8 @@ packages:
     resolution: {integrity: sha512-6c85Hp8YC5YqqJAewe6y/yjZcWyyk5/LK+z5MAJwNqiHvfNuONqqOheAuyGSQvfFzPrZox22kEhITS0l+ZSINw==}
     engines: {node: '>=22.12'}
 
-  groq@6.24.0:
-    resolution: {integrity: sha512-HzSEcR/exLPAyvOdpzkn+UXYIrp5aYNFzVnAv2IB+XTRXQlkbczhmItJ5xXewbpxqDxJkjowaYT7ovbV0Z+sTg==}
+  groq@6.25.0:
+    resolution: {integrity: sha512-omyg6t6oUcqfuitJiYBQ77N5ZyPACKIfweAnnpbHOLuTqgFIF6kSdI4UDLE41jMOms+3gkemFgSYrjkqZb1pYQ==}
     engines: {node: '>=22.12'}
 
   gunzip-maybe@1.4.2:
@@ -10621,7 +10621,7 @@ snapshots:
       '@sanity/worker-channels': 2.0.0
       chokidar: 3.6.0
       globby: 11.1.0
-      groq: 6.24.0
+      groq: 6.25.0
       groq-js: 2.0.3
       json5: 2.2.3
       lodash-es: 4.18.1
@@ -10937,7 +10937,7 @@ snapshots:
       '@sanity/telemetry': 1.1.0(react@19.3.1)
       '@sanity/types': 6.24.0(@types/react@19.3.0)
       '@sentry/browser': 11.16.0
-      groq: 6.24.0
+      groq: 6.25.0
       groq-js: 2.0.3
       reselect: 5.3.0
       rxjs: 7.8.2
@@ -13186,7 +13186,7 @@ snapshots:
     dependencies:
       obug: 2.2.1
 
-  groq@6.24.0: {}
+  groq@6.25.0: {}
 
   gunzip-maybe@1.4.2:
     dependencies:
