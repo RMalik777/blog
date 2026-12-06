@@ -41,7 +41,7 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@portabletext/types": "^4.0.3",
-		"@sanity/types": "^6.25.0",
+		"@sanity/types": "^6.27.0",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"@typescript-eslint/parser": "^8.74.0",
