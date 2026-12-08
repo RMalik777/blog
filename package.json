@@ -18,7 +18,7 @@
 		"@astrojs/react": "^7.1.9",
 		"@astrojs/sitemap": "^3.7.7",
 		"@base-ui/react": "^1.9.0",
-		"@sanity/astro": "^3.6.2",
+		"@sanity/astro": "^4.1.2",
 		"@sanity/client": "^8.18.0",
 		"@sanity/document-internationalization": "^6.3.3",
 		"@sanity/image-url": "^2.2.0",
