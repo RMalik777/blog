@@ -22,7 +22,7 @@
 		"@sanity/client": "^8.18.0",
 		"@sanity/document-internationalization": "^6.3.3",
 		"@sanity/image-url": "^2.2.0",
-		"@sanity/vision": "^6.27.0",
+		"@sanity/vision": "^7.0.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"astro": "^7.4.14",
 		"astro-portabletext": "^1.0.1",
