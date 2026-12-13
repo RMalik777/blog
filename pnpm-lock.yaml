@@ -289,8 +289,8 @@ importers:
         specifier: ^4.0.3
         version: 4.0.3
       '@sanity/types':
-        specifier: ^6.27.0
-        version: 6.27.0(@types/react@19.3.3)
+        specifier: ^7.0.0
+        version: 7.0.0(@types/react@19.3.3)
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
@@ -3243,6 +3243,12 @@ packages:
   '@sanity/types@6.27.0':
     resolution: {integrity: sha512-Jx61Mj45YFzvUQGywxdrdEsv4EpahWrWPaU8N7re6FaPNlD20v2PvYHweql2ukQ4xENWKcrIr4kL6LIVgXY+Ow==}
     engines: {node: '>=22.12'}
+    peerDependencies:
+      '@types/react': '*'
+
+  '@sanity/types@7.0.0':
+    resolution: {integrity: sha512-rx/B5M+ik/HFDZjWnRqlyGYj3dPNKFWPtK/2wpWMwCO35xPGg6k+uLElbrqHF2Avp+6GmLbMP88D8Lg1+zxCtQ==}
+    engines: {node: '>=22.21'}
     peerDependencies:
       '@types/react': '*'
 
@@ -11080,6 +11086,13 @@ snapshots:
     dependencies:
       '@sanity/client': 8.18.0
       '@sanity/media-library-types': 1.8.0(@sanity/types@6.27.0(@types/react@19.3.3))
+      '@types/react': 19.3.3
+    transitivePeerDependencies:
+      - vitest
+
+  '@sanity/types@7.0.0(@types/react@19.3.3)':
+    dependencies:
+      '@sanity/client': 8.18.0
       '@types/react': 19.3.3
     transitivePeerDependencies:
       - vitest
